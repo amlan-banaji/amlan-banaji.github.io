@@ -10,6 +10,7 @@ These articles are freely available on arXiv; see the links below, or my [comple
 
 ## Research Articles
 ### Preprints: 
+17. A. Banaji. *Self-affine sets with distinct lower and upper box dimensions,* 2026, [arXiv](https://arxiv.org/abs/2612.11237).  
 16. A. Banaji and H. Yu. *Fourier transform of nonlinear images of self-similar measures: qualitative aspects,* 2026, [arXiv](https://arxiv.org/abs/2606.09743).  
 15. A. Banaji, H. Chen, A. Rutar and W. Wang. *Attainable forms of lower spectra,* 2026, [arXiv](https://arxiv.org/abs/2603.03174).  
 14. S. Baker and A. Banaji. *Self-similar and self-conformal measures with slow Fourier decay,* 2026, [arXiv](https://arxiv.org/abs/2602.05593).  
