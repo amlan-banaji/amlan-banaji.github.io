@@ -14,10 +14,11 @@ These articles are freely available on arXiv; see the links below, or my [comple
 16. A. Banaji and H. Yu. *Fourier transform of nonlinear images of self-similar measures: qualitative aspects,* 2026, [arXiv](https://arxiv.org/abs/2606.09743).  
 15. A. Banaji, H. Chen, A. Rutar and W. Wang. *Attainable forms of lower spectra,* 2026, [arXiv](https://arxiv.org/abs/2603.03174).  
 14. S. Baker and A. Banaji. *Self-similar and self-conformal measures with slow Fourier decay,* 2026, [arXiv](https://arxiv.org/abs/2602.05593).  
-13. A. Banaji and A. Rutar. *Lower box dimension of infinitely generated self-conformal sets,* 2024, [arXiv](https://arxiv.org/abs/2406.12821).  
 {:start="16"}
 {: reversed="reversed"}
 ### Accepted: 
+13. A. Banaji and A. Rutar. *Lower box dimension of infinitely generated self-conformal sets,* 2024, [arXiv](https://arxiv.org/abs/2406.12821).  
+To appear in **Communications of the American Mathematical Society**
 12. S. Baker, A. Banaji, D.-J. Feng, C.-K. Lai and Y. Xiong. *Distinct dimensions for attractors of bi-Lipschitz iterated function systems,* 2025, [arXiv](https://arxiv.org/abs/2509.22084).  
 To appear in **Analysis & PDE**
 11. A. Banaji and H. Yu. *Fourier transform of nonlinear images of self-similar measures: quantitative aspects,* 2025, [arXiv](https://arxiv.org/abs/2503.07508).  
